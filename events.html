@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Events</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <button onclick="toggleTheme()" class="theme-btn">🌙 Dark Mode</button>
+
+<header>
+  <h1>Available Events</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="myevents.html">My Events</a>
+    <a href="help.html">Help</a>
+  </nav>
+</header>
+
+<section class="cards">
+
+  <div class="card">
+    <h3>Coding Competition</h3>
+    <p>Date: 20 May 2026</p>
+    <p>Time: 10:00 AM</p>
+    <p>Venue: Lab 1</p>
+    <p>Fee: ₹100</p>
+
+    <p class="countdown" data-date="2026-05-20T10:00:00"></p>
+
+    <p>
+    Seats Left: 
+    <span id="seats-CodingCompetition">20</span>
+    </p>
+
+    <button onclick="selectEventWithSeats('Coding Competition', 100, 'CodingCompetition')">
+    Register
+    </button>
+  </div>
+
+  <div class="card">
+    <h3>Paper Presentation</h3>
+    <p>Date: 21 May 2026</p>
+    <p>Time: 11:00 AM</p>
+    <p>Venue: Seminar Hall</p>
+    <p>Fee: ₹150</p>
+
+    <p class="countdown" data-date="2026-05-20T10:00:00"></p>
+    <p>Seats Left:<span id="seats-PaperPresentation">25</span></p>
+    <button onclick="selectEventWithSeats('Paper Presentation', 150, 'PaperPresentation')">Register</button>
+
+  </div>
+
+  <div class="card">
+    <h3>Dance Competition</h3>
+    <p>Date: 22 May 2026</p>
+    <p>Time: 2:00 PM</p>
+    <p>Venue: Auditorium</p>
+    <p>Fee: ₹200</p>
+
+    <p class="countdown" data-date="2026-05-20T10:00:00"></p>
+
+    <p>Seats Left:<span id="seats-DanceCompetition">15</span></p>
+    <button onclick="selectEventWithSeats('Dance Competition', 200, 'DanceCompetition')">
+    Register
+    </button>
+  </div>
+
+  <div class="card">
+    <h3>Singing Competition</h3>
+    <p>Date: 23 May 2026</p>
+    <p>Time: 3:00 PM</p>
+    <p>Venue: Open Stage</p>
+    <p>Fee: ₹100</p>
+
+    <p class="countdown" data-date="2026-05-20T10:00:00"></p>
+    <p>Seats Left:<span id="seats-SingingCompetition">18</span></p>
+    <button onclick="selectEventWithSeats('Singing Competition', 100, 'SingingCompetition')">
+    Register
+    </button>
+
+   
+  </div>
+
+  <div class="card">
+    <h3>Photography</h3>
+    <p>Date: 24 May 2026</p>
+    <p>Time: 9:00 AM</p>
+    <p>Venue: Campus</p>
+    <p>Fee: ₹120</p>
+
+    <p class="countdown" data-date="2026-05-20T10:00:00"></p>
+    <p>Seats Left:<span id="seats-Photography">12</span></p>
+    <button onclick="selectEventWithSeats('Photography', 120, 'Photography')">
+    Register
+    </button>
+  </div>
+
+  <div class="card">
+    <h3>Drawing Competition</h3>
+    <p>Date: 25 May 2026</p>
+    <p>Time: 1:00 PM</p>
+    <p>Venue: Room 204</p>
+    <p>Fee: ₹80</p>
+
+    <p class="countdown" data-date="2026-05-20T10:00:00"></p>
+    <p>Seats Left:<span id="seats-DrawingCompetition">10</span></p>
+    <button onclick="selectEventWithSeats('Drawing Competition', 80, 'DrawingCompetition')">
+    Register
+    </button>
+  </div>
+
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Payment</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body onload="loadPaymentDetails()">
+    <button onclick="toggleTheme()" class="theme-btn">🌙 Dark Mode</button>
+
+<div class="form-box">
+  <h2>Payment Page</h2>
+
+  <p><b>Selected Event:</b> <span id="payEvent"></span></p>
+  <p><b>Amount:</b> ₹<span id="payAmount"></span></p>
+
+  <select id="paymentMethod">
+    <option value="">Select Payment Method</option>
+    <option value="UPI">UPI</option>
+    <option value="Card">Card</option>
+    <option value="Net Banking">Net Banking</option>
+  </select>
+
+  <button onclick="makePayment()">Pay Now</button>
+
+  <p><a href="events.html">Back to Events</a></p>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

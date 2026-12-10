@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Download Certificate</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="form-box">
+  <h2>Download Participation Certificate</h2>
+
+  <input type="text" id="studentName" placeholder="Enter Student Name">
+  <input type="text" id="eventName" placeholder="Enter Event Name">
+
+  <button onclick="generateCertificate()">Generate Certificate</button>
+
+  <br><br>
+
+  <canvas id="certificateCanvas" width="800" height="500"></canvas>
+
+  <br><br>
+
+  <button onclick="downloadCertificate()">Download Certificate</button>
+
+  <p><a href="index.html">Back to Home</a></p>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
